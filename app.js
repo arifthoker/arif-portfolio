@@ -23,8 +23,8 @@
       stack: ['React', 'TypeScript', 'Tailwind CSS', 'Vite', 'Supabase'],
       note: '',
       links: [
-        { label: 'Live Demo', url: 'https://thokerarif555.github.io/kicks365/', variant: 'primary' },
-        { label: 'Source Code', url: 'https://github.com/thokerarif555/kicks365', variant: 'ghost' }
+        { label: 'Live Demo', url: 'https://arifthoker.github.io/kicks365/', variant: 'primary' },
+        { label: 'Source Code', url: 'https://github.com/arifthoker/kicks365', variant: 'ghost' }
       ]
     },
     'kicks365-demo': {
@@ -38,8 +38,8 @@
       stack: ['HTML5', 'CSS3', 'JavaScript'],
       note: 'Client-side demonstration only — checkout and ordering are disabled.',
       links: [
-        { label: 'Live Demo', url: 'https://thokerarif555.github.io/kicks-365-demo/', variant: 'primary' },
-        { label: 'Source Code', url: 'https://github.com/thokerarif555/kicks-365-demo', variant: 'ghost' }
+        { label: 'Live Demo', url: 'https://arifthoker.github.io/kicks-365-demo/', variant: 'primary' },
+        { label: 'Source Code', url: 'https://github.com/arifthoker/kicks-365-demo', variant: 'ghost' }
       ]
     },
     bazario: {
