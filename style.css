@@ -166,6 +166,17 @@ html.no-webgl .scene-canvas {
   display: none;
 }
 
+html.no-webgl .fallback-backdrop {
+  background: #050505 url('assets/hero-bg.webp') center / cover no-repeat;
+}
+
+html.no-webgl .fallback-backdrop::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(5, 5, 5, 0.55) 0%, rgba(5, 5, 5, 0.85) 100%);
+}
+
 .fallback-backdrop {
   position: fixed;
   inset: 0;
@@ -1277,6 +1288,50 @@ html.no-webgl .skills-fallback-grid {
 /* ==========================================================================
    5. 3D FLOATING PROJECT GALLERY
    ========================================================================== */
+
+.visual-frame--profile img {
+  object-position: center top;
+}
+
+.visual-frame--profile {
+  border-color: rgba(92, 164, 255, 0.28);
+  box-shadow: 0 32px 75px -24px rgba(0, 0, 0, 0.96), 0 0 46px -18px rgba(56, 130, 255, 0.35);
+}
+
+.showcase-stage {
+  position: relative;
+  margin-block-end: 2.5rem;
+  border-radius: 1.35rem;
+  overflow: clip;
+  border: 1px solid rgba(92, 164, 255, 0.28);
+  background: #06090f;
+  aspect-ratio: 16 / 8.5;
+  max-block-size: 380px;
+  inline-size: 100%;
+  box-shadow: 0 30px 70px -28px rgba(0, 0, 0, 0.94), 0 0 55px -26px rgba(56, 130, 255, 0.42);
+}
+
+.showcase-stage img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+}
+
+.showcase-overlay {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: clamp(1.1rem, 2.5vw, 1.85rem);
+  background: linear-gradient(180deg, transparent 0%, rgba(5, 7, 12, 0.88) 72%, rgba(5, 7, 12, 0.96) 100%);
+  display: grid;
+  gap: 0.3rem;
+}
+
+.showcase-overlay p {
+  font-size: clamp(0.88rem, 1.2vw, 0.98rem);
+  color: var(--text-soft);
+  max-inline-size: 56ch;
+}
 
 .projects-3d-gallery {
   display: grid;
